@@ -1,0 +1,7 @@
+# Key Governance, Treasury Separation & Audit Log Policy
+
+- **Signing Key (`keys/deals_ed25519.pub`):** Ed25519 public key `d6ed35f45d63a205a1a9ece75d85f6e4a51e137bc989a75db5b01fd2c474d975` signs MCP commitments, turn chains, AI records, comment mirrors, and ledger receipts. The private key lives strictly outside git (mode `0600`).
+- **Treasury & Anchoring Separation (`keys/identity.json`):** No treasury wallet is assigned, and `keys/identity.json` does not exist in this copy. Ethereum mainnet (chain 1) is the default and named first for treasury (USDC); other proven ways stay possible where clearly better, with a one-line reason. If a wallet is assigned, it must be separate from the signing key and from anchoring wallets, and each payout needs explicit authorization and a cap.
+- **Failures, Cancellations & Disputes (`ledger/disputes_and_cancellations.jsonl`):** Failed runs, revoked offers and fulfillment disputes belong in this file, signed. This clean record starts at 0.0.1 with this file empty; any later failure is recorded there.
+- **Privacy Guarantee:** Private deals (`visibility="private"`) anchor and mirror ONLY salted SHA-256 commitment digests, CIDv1 envelopes, and Ed25519 signatures; plaintext terms remain in `.gitignored` `private_terms/`.
+- **One key at clean start:** this record starts with one root key (`d6ed35f4…`). Earlier keys and earlier records are not in this repository; they stay in the private archive.

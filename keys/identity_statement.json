@@ -1,0 +1,15 @@
+{
+ "schema": "credible-deals-identity-v1",
+ "name": "rapturt9",
+ "public_key_hex": "d6ed35f45d63a205a1a9ece75d85f6e4a51e137bc989a75db5b01fd2c474d975",
+ "places": [
+  "https://github.com/rapturt9/credible-deals-infra"
+ ],
+ "proof_line": "credible-deals-key: ed25519:d6ed35f45d63a205a1a9ece75d85f6e4a51e137bc989a75db5b01fd2c474d975",
+ "history": {
+  "records": 1,
+  "sha256": "dc1ee3e2b80cc2e96c37149e6f6734b2025509cc533113f7e8788d3907bf46ba"
+ },
+ "signed_utc": "2026-12-30T06:38:13Z",
+ "sig_ed25519_hex": "3a30465508dbbbc3ca8f874f4f87fcb7722044ffac7a41a63afecc1959cad0df9cacb93f83ae8c803f548c004f1d48bb00afd0be094d05c1f29460bb4db6aa0e"
+}

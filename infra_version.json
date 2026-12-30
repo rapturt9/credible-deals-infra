@@ -1,0 +1,13 @@
+{
+  "infra_version": "0.0.1",
+  "policy_version": "0.0.1",
+  "policy_sha256": "fb9114cf73c7237dad13b38834c82efe53575060daef626fc9b0434417ff3eaf",
+  "server_sha256": "8ae8c3903d39077f18a7bbf3edb1f00e283496e534dabfc4307bf82934c8fd12",
+  "honored_ledger_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "disputes_ledger_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "ed25519_pub_hex": "d6ed35f45d63a205a1a9ece75d85f6e4a51e137bc989a75db5b01fd2c474d975",
+  "recorded_utc": "2026-12-30T06:13:26.329195+00:00",
+  "template_tag": "v0.0.1",
+  "template_commit": "e71658a58b216b706fdf7ea113012a7992b642a2",
+  "template_note": "Instance of the credible-deals-infra template tag v0.0.1; records, keys and docs are our own."
+}
